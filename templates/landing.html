@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmogShield — Navigate Severe Winter Smog &amp; Urban Air Pollution</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="/" class="nav-brand">
+        <span class="nav-logo" aria-hidden="true">🛡️</span>
+        <span class="nav-name">SmogShield</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#why-winter">Why Winter Smog</a>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#cities">City Presets</a>
+      </nav>
+
+      <a href="/dashboard" class="btn btn-nav">Launch Assistant →</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-pill">Winter Smog &amp; Urban Air Pollution Vertical</div>
+          <h1 id="hero-title" class="hero-title">
+            Breathe Safer Through Severe Winter Smog.
+          </h1>
+          <p class="hero-subtitle">
+            A GenAI-powered family &amp; community companion that builds low-emission daily routines,
+            budget-smart indoor air quality hacks, and sustainable commute or fuel swaps—while showing
+            the <strong>exact quantified impact</strong> of every choice.
+          </p>
+
+          <div class="hero-actions">
+            <a href="/dashboard" class="btn btn-primary btn-lg">Build Your Family Plan →</a>
+            <a href="#how-it-works" class="btn btn-ghost btn-lg">See How It Works</a>
+          </div>
+
+          <div class="hero-trust">
+            <span>✓ Works Offline or with Live Open-Meteo AQI</span>
+            <span>✓ $0 to HEPA Budget Tiers</span>
+            <span>✓ Gemini / Local Grounded AI</span>
+          </div>
+        </div>
+
+        <!-- Hero Snapshot Card -->
+        <aside class="hero-card" aria-label="Example winter smog impact preview">
+          <div class="preview-header">
+            <div>
+              <div class="preview-city">Delhi NCR • Winter Inversion</div>
+              <div class="preview-sub">4-Person Family • Kids + Budget DIY</div>
+            </div>
+            <span class="preview-badge">AQI 345 • Severe</span>
+          </div>
+
+          <div class="preview-metrics">
+            <div class="p-stat">
+              <span class="p-label">Daily PM2.5 Inhaled</span>
+              <strong class="p-val">2,010 → 612 µg</strong>
+              <span class="p-tag">-69.5% exposure</span>
+            </div>
+            <div class="p-stat">
+              <span class="p-label">Weekly Emissions Cut</span>
+              <strong class="p-val">38.1 kg CO₂</strong>
+              <span class="p-sub">49.2 g soot PM2.5 avoided</span>
+            </div>
+          </div>
+
+          <div class="preview-list">
+            <div class="p-item">
+              <span class="p-dot p-dot-blue" aria-hidden="true"></span>
+              <div>
+                <strong>DIY Box-Fan + MERV-13 Cube</strong>
+                <p>Cuts indoor PM2.5 ~45% for ~$25–35 vs. $250 commercial HEPA.</p>
+              </div>
+            </div>
+            <div class="p-item">
+              <span class="p-dot p-dot-amber" aria-hidden="true"></span>
+              <div>
+                <strong>Shift Errands Out of Inversion Peaks</strong>
+                <p>Avoids 06:00–10:30 ground-trapped exhaust at $0 cost.</p>
+              </div>
+            </div>
+            <div class="p-item">
+              <span class="p-dot p-dot-green" aria-hidden="true"></span>
+              <div>
+                <strong>3-Day Metro / School Carpool Swap</strong>
+                <p>Eliminates cold-start winter diesel/petrol soot spikes.</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Why Winter Smog Is Different -->
+    <section id="why-winter" class="section section-light">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">THE CHALLENGE</span>
+          <h2>Why Winter Smog Needs Smarter Daily Decisions</h2>
+          <p>Generic "stay indoors" alerts fail families who commute, cook, and send kids to school every day.</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">❄️</div>
+            <h3>Cold-Air Thermal Inversions</h3>
+            <p>
+              Cold morning and evening air acts like a lid over cities, trapping vehicle exhaust and
+              biomass smoke at breathing height—while midday sun briefly lifts and disperses pollutants.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">🏠</div>
+            <h3>Indoor Infiltration &amp; Fuel Spikes</h3>
+            <p>
+              Up to 68% of outdoor PM2.5 leaks through unsealed frames, and gas or wood cooking adds
+              sharp indoor peaks—making affordable room-sealing and DIY filtration vital.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">🏘️</div>
+            <h3>Collective Neighborhood Impact</h3>
+            <p>
+              Cold engine starts, school-gate idling, and dry-leaf bonfires amplify block-level haze.
+              Coordinated family swaps multiply clean-air gains across an entire community.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section id="features" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">CAPABILITIES</span>
+          <h2>Built Around Real Families, Budgets &amp; Local Science</h2>
+          <p>Every recommendation explains <em>why</em> it works and quantifies your health, carbon, and cost impact.</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🕒</div>
+            <h3>Inversion-Aware Daily Schedule</h3>
+            <p>5-slot time-of-day planner aligned to morning trapping peaks, afternoon dispersion windows, and overnight sleep zones.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🛠️</div>
+            <h3>Budget-Matched IAQ Hacks</h3>
+            <p>Tailored to your budget: $0 wet-towel clean-room barriers, &lt;$35 Corsi-Rosenthal DIY filter cubes, or True HEPA H13 sizing.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">📊</div>
+            <h3>Quantified Impact Dashboard</h3>
+            <p>Visualizes daily inhaled PM2.5 before vs. after your plan alongside weekly CO₂ and soot avoided.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🤖</div>
+            <h3>Grounded GenAI Advisor</h3>
+            <p>Ask follow-up questions about masks, window sealing, or cooking—grounded directly in your verified household metrics.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">♻️</div>
+            <h3>Sustainable Lifestyle Swaps</h3>
+            <p>Targeted shifts for your exact commute (petrol/diesel/two-wheeler), cooking fuel (biomass/LPG/gas), and winter heating.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🌍</div>
+            <h3>90-Day Community Multiplier</h3>
+            <p>Simulate collective winter CO₂ tonnes, soot avoided, and car-free days across 5 to 1,000 participating households.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section section-light">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">WORKFLOW</span>
+          <h2>How SmogShield Works in 3 Steps</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Set Location &amp; Household Context</h3>
+            <p>Pick a winter smog city preset, enter a custom AQI, or fetch live Open-Meteo data—then select sensitive groups, budget, commute, and fuels.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Inspect Tailored Plan &amp; Schedule</h3>
+            <p>See your 0–100 household risk score, optimal ventilation window, and prioritized routines ranked by PM2.5 exposure reduction.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Chat with GenAI &amp; Scale Together</h3>
+            <p>Ask specific questions in plain language and use the Community Multiplier to rally school carpools and zero-burning pledges.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- City Presets -->
+    <section id="cities" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">QUICK START</span>
+          <h2>Jump Straight Into a Winter Smog Profile</h2>
+          <p>Select any city below to open the interactive dashboard pre-configured for that region.</p>
+        </div>
+
+        <div class="city-grid">
+          <a class="city-card" href="/dashboard?city=Delhi%20NCR%2C%20India">
+            <div class="city-top">
+              <strong>Delhi NCR, India</strong>
+              <span class="city-aqi aqi-severe">AQI ~345</span>
+            </div>
+            <p>Severe radiation inversion &amp; regional smoke trapping</p>
+          </a>
+
+          <a class="city-card" href="/dashboard?city=Lahore%2C%20Pakistan">
+            <div class="city-top">
+              <strong>Lahore, Pakistan</strong>
+              <span class="city-aqi aqi-severe">AQI ~315</span>
+            </div>
+            <p>Persistent cold-air dome trapping diesel &amp; kiln smoke</p>
+          </a>
+
+          <a class="city-card" href="/dashboard?city=Beijing%2C%20China">
+            <div class="city-top">
+              <strong>Beijing, China</strong>
+              <span class="city-aqi aqi-poor">AQI ~165</span>
+            </div>
+            <p>Winter heating episodes aggravated by calm winds</p>
+          </a>
+
+          <a class="city-card" href="/dashboard?city=Milan%20(Po%20Valley)%2C%20Italy">
+            <div class="city-top">
+              <strong>Milan (Po Valley), Italy</strong>
+              <span class="city-aqi aqi-poor">AQI ~145</span>
+            </div>
+            <p>Alpine basin stagnating traffic &amp; wood-stove PM2.5</p>
+          </a>
+
+          <a class="city-card" href="/dashboard?city=Salt%20Lake%20City%2C%20USA">
+            <div class="city-top">
+              <strong>Salt Lake City, USA</strong>
+              <span class="city-aqi aqi-poor">AQI ~138</span>
+            </div>
+            <p>Mountain-valley cold pool trapping tailpipe emissions</p>
+          </a>
+
+          <a class="city-card" href="/dashboard?city=London%2C%20UK">
+            <div class="city-top">
+              <strong>London, UK</strong>
+              <span class="city-aqi aqi-moderate">AQI ~78</span>
+            </div>
+            <p>Calm winter high-pressure NO₂ &amp; wood-smoke haze</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <div>
+          <h2>Ready to Cut Your Household's Winter Smog Exposure?</h2>
+          <p>Calculate your personalized routine, indoor clean-air plan, and community impact in under 30 seconds.</p>
+        </div>
+        <a href="/dashboard" class="btn btn-primary btn-lg">Open SmogShield Dashboard →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>SmogShield</strong> — GenAI Winter Smog &amp; Urban Air Pollution Companion for Families &amp; Communities.</p>
+      <p class="footer-note">Informational environmental guidance; consult a clinician for acute respiratory symptoms.</p>
+    </div>
+  </footer>
+</body>
+</html>
