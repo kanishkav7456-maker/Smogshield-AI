@@ -1,5 +1,7 @@
 # SmogShield — GenAI Winter Smog & Urban Air Quality Assistant
 
+**Live Deployment:** https://smogshield-ai-6e39.onrender.com
+
 **SmogShield** is a lightweight, GenAI-powered assistant that helps families and communities navigate severe winter smog and urban air pollution. It recommends low-emission daily routines, budget-aware indoor air quality (IAQ) hacks, and sustainable commute/cooking/heating alternatives tailored to the user's location and household lifestyle—while clearly quantifying the direct health, emission, and cost impact of every choice.
 
 ---
